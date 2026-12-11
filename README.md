@@ -1,16 +1,16 @@
-## Hi there 👋
+# Mohaned Tahon
 
-<!--
-**ra3-x6/ra3-x6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Science student at Egyptian Chinese University. I build Python APIs and reporting tools, write automated tests, and work on Arabic and English AI evaluation.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What to look at |
+| --- | --- |
+| [Orders and Inventory API](https://github.com/ra3-x6/orders-inventory-api) | FastAPI service with stock reservations, safe retries, and SQLite and PostgreSQL checks in GitHub Actions. Start with the API demo or the pytest suite. |
+| [Sales Report Automation](https://github.com/ra3-x6/sales-report-automation) | Python CLI that validates order exports and produces an Excel workbook with sales totals, charts, and rejected rows. A sample workbook is included. |
+| [NYC 311 Pothole Closure Audit](https://github.com/ra3-x6/nyc-311-pothole-audit) | Reproducible pandas analysis of seven-day closure for 11,563 service requests, with a notebook and borough-level results. |
+| [Capital Bikeshare Forecast](https://github.com/ra3-x6/capital-bikeshare-forecast) | Next-day forecasting backtest comparing Ridge regression with two baselines. The previous-day baseline had the lowest overall holdout error. |
+
+The Orders API and Sales Report CLI work together. Run the API demo to generate an order CSV, then use the CLI to turn it into an Excel report.
+
+[LinkedIn](https://www.linkedin.com/in/mohanedxtahon/)
